@@ -1,0 +1,11 @@
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/uninstall.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/hydrone_cpp_tasks_uninstall.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/base_detector.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/inspection_task.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/test.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/edit_cache.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/rebuild_cache.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/list_install_components.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/install.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/install/local.dir
+/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks/CMakeFiles/install/strip.dir

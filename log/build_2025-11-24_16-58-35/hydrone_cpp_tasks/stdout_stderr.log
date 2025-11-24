@@ -1,0 +1,22 @@
+[100%] Built target base_detector
+[100%] Built target inspection_task
+-- Install configuration: ""
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/lib/hydrone_cpp_tasks/base_detector
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/lib/hydrone_cpp_tasks/inspection_task
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/include/hydrone_cpp_tasks
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/include/hydrone_cpp_tasks/detect_number.hpp
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/ament_index/resource_index/package_run_dependencies/hydrone_cpp_tasks
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/ament_index/resource_index/parent_prefix_path/hydrone_cpp_tasks
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/ament_prefix_path.sh
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/path.sh
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/path.dsv
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.bash
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.sh
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.zsh
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.dsv
+-- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/package.dsv
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/ament_index/resource_index/packages/hydrone_cpp_tasks
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/cmake/hydrone_cpp_tasksConfig.cmake
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/cmake/hydrone_cpp_tasksConfig-version.cmake
+-- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/package.xml

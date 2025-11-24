@@ -1,0 +1,19 @@
+running egg_info
+writing ../../build/hydrone_tasks/hydrone_tasks.egg-info/PKG-INFO
+writing dependency_links to ../../build/hydrone_tasks/hydrone_tasks.egg-info/dependency_links.txt
+writing entry points to ../../build/hydrone_tasks/hydrone_tasks.egg-info/entry_points.txt
+writing requirements to ../../build/hydrone_tasks/hydrone_tasks.egg-info/requires.txt
+writing top-level names to ../../build/hydrone_tasks/hydrone_tasks.egg-info/top_level.txt
+reading manifest file '../../build/hydrone_tasks/hydrone_tasks.egg-info/SOURCES.txt'
+writing manifest file '../../build/hydrone_tasks/hydrone_tasks.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/aryan/hydrone_workspace/ros2_ws/install/hydrone_tasks/lib/python3.10/site-packages/hydrone_tasks-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/hydrone_tasks/hydrone_tasks.egg-info to /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_tasks/lib/python3.10/site-packages/hydrone_tasks-0.0.0-py3.10.egg-info
+running install_scripts
+Installing sensors_detector script to /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_tasks/lib/hydrone_tasks
+writing list of installed files to '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_tasks/install.log'

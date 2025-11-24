@@ -1,0 +1,13 @@
+[01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/detect_number.cpp:[m[K In member function ‘[01m[Kvoid Detect::processImage(bool)[m[K’:
+[01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/detect_number.cpp:25:47:[m[K [01;31m[Kerror: [m[K‘[01m[KCV_SHAPE_CROSS[m[K’ was not declared in this scope
+   25 |         Mat structure = getStructuringElement([01;31m[KCV_SHAPE_CROSS[m[K, Size(9, 6));
+      |                                               [01;31m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/inspection_task.dir/build.make:90: CMakeFiles/inspection_task.dir/src/detect_number.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+[01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/inspection_task.cpp:[m[K In member function ‘[01m[Kbool Percent::isPercent()[m[K’:
+[01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/inspection_task.cpp:202:62:[m[K [01;35m[Kwarning: [m[K‘[01m[K*[m[K’ in boolean context, suggest ‘[01m[K&&[m[K’ instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wint-in-bool-context-Wint-in-bool-context]8;;[m[K]
+  202 |         return [01;35m[Kthis->isON[0] * this->isON[1] * this->isON[2] * this->isON[3][m[K;
+      |                [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/inspection_task.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

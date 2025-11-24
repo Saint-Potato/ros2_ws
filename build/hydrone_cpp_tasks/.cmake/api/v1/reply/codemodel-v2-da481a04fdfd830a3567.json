@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-3ae4c76b44f64f3d653d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "hydrone_cpp_tasks",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "base_detector::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_detector-f4984de897b43b5498ef.json",
+					"name" : "base_detector",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hydrone_cpp_tasks_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hydrone_cpp_tasks_uninstall-8db4da4abc87b49aff5f.json",
+					"name" : "hydrone_cpp_tasks_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspection_task::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspection_task-12e05bfa86fd5b2cb65e.json",
+					"name" : "inspection_task",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c06a000d4fbf8eed941d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks",
+		"source" : "/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

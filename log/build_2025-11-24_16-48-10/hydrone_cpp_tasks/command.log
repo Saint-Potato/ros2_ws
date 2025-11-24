@@ -1,0 +1,2 @@
+Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks -- -j12 -l12
+Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks -- -j12 -l12

@@ -1,0 +1,26 @@
+[0.017s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks -- -j12 -l12
+[0.080s] [100%] Built target base_detector
+[0.080s] [100%] Built target inspection_task
+[0.223s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks -- -j12 -l12
+[0.236s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks
+[0.243s] -- Install configuration: ""
+[0.244s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/lib/hydrone_cpp_tasks/base_detector
+[0.244s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/lib/hydrone_cpp_tasks/inspection_task
+[0.244s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/include/hydrone_cpp_tasks
+[0.244s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/include/hydrone_cpp_tasks/detect_number.hpp
+[0.244s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/ament_index/resource_index/package_run_dependencies/hydrone_cpp_tasks
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/ament_index/resource_index/parent_prefix_path/hydrone_cpp_tasks
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/ament_prefix_path.sh
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/ament_prefix_path.dsv
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/path.sh
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/path.dsv
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.bash
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.sh
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.zsh
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.dsv
+[0.245s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/package.dsv
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/ament_index/resource_index/packages/hydrone_cpp_tasks
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/cmake/hydrone_cpp_tasksConfig.cmake
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/cmake/hydrone_cpp_tasksConfig-version.cmake
+[0.245s] -- Up-to-date: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/package.xml
+[0.249s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks

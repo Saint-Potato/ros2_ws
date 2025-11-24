@@ -1,0 +1,58 @@
+[0.018s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/aryan/hydrone_workspace/ros2_ws/src/hydrone_description -DCMAKE_INSTALL_PREFIX=/home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description
+[0.079s] -- The C compiler identification is GNU 11.4.0
+[0.135s] -- The CXX compiler identification is GNU 11.4.0
+[0.142s] -- Detecting C compiler ABI info
+[0.215s] -- Detecting C compiler ABI info - done
+[0.224s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.224s] -- Detecting C compile features
+[0.224s] -- Detecting C compile features - done
+[0.227s] -- Detecting CXX compiler ABI info
+[0.313s] -- Detecting CXX compiler ABI info - done
+[0.325s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.325s] -- Detecting CXX compile features
+[0.326s] -- Detecting CXX compile features - done
+[0.329s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.709s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.824s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.930s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.931s] -- Added test 'lint_cmake' to check CMake code style
+[0.932s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.937s] -- Added test 'xmllint' to check XML markup files
+[0.940s] -- Configuring done
+[0.944s] -- Generating done
+[0.949s] -- Build files have been written to: /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description
+[0.963s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/aryan/hydrone_workspace/ros2_ws/src/hydrone_description -DCMAKE_INSTALL_PREFIX=/home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description
+[0.964s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description -- -j12 -l12
+[1.061s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description -- -j12 -l12
+[1.062s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description
+[1.070s] -- Install configuration: ""
+[1.071s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/launch
+[1.072s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/launch/hydrone_sim.launch.py
+[1.072s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/models
+[1.072s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/models/hydrone
+[1.072s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/models/hydrone/model.config
+[1.072s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/models/hydrone/hydrone.sdf
+[1.072s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/config
+[1.072s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/config/hydrone_airframe
+[1.072s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/meshes
+[1.072s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/meshes/aquatic_propeller.dae
+[1.073s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/meshes/aerial_propeller_2.dae
+[1.086s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/meshes/aquatic_propeller_1.dae
+[1.090s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/meshes/hydrone_base.dae
+[1.220s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/meshes/aerial_propeller_1.dae
+[1.229s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/ament_index/resource_index/package_run_dependencies/hydrone_description
+[1.229s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/ament_index/resource_index/parent_prefix_path/hydrone_description
+[1.232s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/environment/ament_prefix_path.sh
+[1.232s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/environment/ament_prefix_path.dsv
+[1.232s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/environment/path.sh
+[1.232s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/environment/path.dsv
+[1.232s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/local_setup.bash
+[1.232s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/local_setup.sh
+[1.233s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/local_setup.zsh
+[1.233s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/local_setup.dsv
+[1.233s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/package.dsv
+[1.233s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/ament_index/resource_index/packages/hydrone_description
+[1.234s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/cmake/hydrone_descriptionConfig.cmake
+[1.235s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/cmake/hydrone_descriptionConfig-version.cmake
+[1.235s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_description/share/hydrone_description/package.xml
+[1.236s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_description

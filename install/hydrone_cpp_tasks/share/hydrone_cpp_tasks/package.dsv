@@ -1,0 +1,8 @@
+source;share/hydrone_cpp_tasks/hook/cmake_prefix_path.ps1
+source;share/hydrone_cpp_tasks/hook/cmake_prefix_path.dsv
+source;share/hydrone_cpp_tasks/hook/cmake_prefix_path.sh
+source;share/hydrone_cpp_tasks/local_setup.bash
+source;share/hydrone_cpp_tasks/local_setup.dsv
+source;share/hydrone_cpp_tasks/local_setup.ps1
+source;share/hydrone_cpp_tasks/local_setup.sh
+source;share/hydrone_cpp_tasks/local_setup.zsh

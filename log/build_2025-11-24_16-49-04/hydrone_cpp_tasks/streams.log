@@ -1,0 +1,15 @@
+[0.012s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks -- -j12 -l12
+[0.057s] [35m[1mConsolidate compiler generated dependencies of target inspection_task[0m
+[0.058s] [35m[1mConsolidate compiler generated dependencies of target base_detector[0m
+[0.079s] [ 60%] [32mBuilding CXX object CMakeFiles/inspection_task.dir/src/detect_number.cpp.o[0m
+[0.079s] [ 80%] [32mBuilding CXX object CMakeFiles/inspection_task.dir/src/inspection_task.cpp.o[0m
+[0.080s] [ 80%] Built target base_detector
+[0.877s] [01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/detect_number.cpp:[m[K In member function ‘[01m[Kvoid Detect::processImage(bool)[m[K’:
+[0.878s] [01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/detect_number.cpp:25:47:[m[K [01;31m[Kerror: [m[K‘[01m[KCV_SHAPE_CROSS[m[K’ was not declared in this scope
+[0.878s]    25 |         Mat structure = getStructuringElement([01;31m[KCV_SHAPE_CROSS[m[K, Size(9, 6));
+[0.878s]       |                                               [01;31m[K^~~~~~~~~~~~~~[m[K
+[0.993s] gmake[2]: *** [CMakeFiles/inspection_task.dir/build.make:90: CMakeFiles/inspection_task.dir/src/detect_number.cpp.o] Error 1
+[0.993s] gmake[2]: *** Waiting for unfinished jobs....
+[8.903s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/inspection_task.dir/all] Error 2
+[8.903s] gmake: *** [Makefile:146: all] Error 2
+[8.906s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks -- -j12 -l12

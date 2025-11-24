@@ -1,0 +1,147 @@
+[0.016s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/aryan/hydrone_workspace/ros2_ws/src/px4_ros_com -DCMAKE_INSTALL_PREFIX=/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com
+[0.122s] -- The C compiler identification is GNU 11.4.0
+[0.200s] -- The CXX compiler identification is GNU 11.4.0
+[0.208s] -- Detecting C compiler ABI info
+[0.307s] -- Detecting C compiler ABI info - done
+[0.314s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.314s] -- Detecting C compile features
+[0.314s] -- Detecting C compile features - done
+[0.317s] -- Detecting CXX compiler ABI info
+[0.422s] -- Detecting CXX compiler ABI info - done
+[0.430s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.430s] -- Detecting CXX compile features
+[0.430s] -- Detecting CXX compile features - done
+[0.439s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.857s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.970s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[1.007s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.013s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.021s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.033s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.050s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.065s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.077s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.082s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.120s] -- Found px4_msgs: 2.0.1 (/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/cmake)
+[1.132s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.192s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.196s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.317s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.354s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.410s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.422s] -- Looking for pthread.h
+[1.516s] -- Looking for pthread.h - found
+[1.516s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.621s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.623s] -- Found Threads: TRUE  
+[1.691s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.724s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[1.737s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.894s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.902s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.903s] -- Configured cppcheck include dirs: /home/aryan/hydrone_workspace/ros2_ws/src/px4_ros_com/include;$<BUILD_INTERFACE:/home/aryan/hydrone_workspace/ros2_ws/src/px4_ros_com/include/px4_ros_com>
+[1.903s] -- Configured cppcheck exclude dirs and/or files: 
+[1.909s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.909s] -- Configured cpplint exclude dirs and/or files: 
+[1.912s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.914s] -- Added test 'lint_cmake' to check CMake code style
+[1.916s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.926s] -- Added test 'uncrustify' to check C / C++ code style
+[1.926s] -- Configured uncrustify additional arguments: 
+[1.927s] -- Added test 'xmllint' to check XML markup files
+[1.930s] -- Configuring done
+[1.968s] -- Generating done
+[1.980s] -- Build files have been written to: /home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com
+[2.001s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/aryan/hydrone_workspace/ros2_ws/src/px4_ros_com -DCMAKE_INSTALL_PREFIX=/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com
+[2.003s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com -- -j12 -l12
+[2.081s] [  8%] [32mBuilding CXX object CMakeFiles/debug_vect_advertiser.dir/src/examples/advertisers/debug_vect_advertiser.cpp.o[0m
+[2.082s] [ 16%] [32mBuilding CXX object CMakeFiles/vehicle_gps_position_listener.dir/src/examples/listeners/vehicle_gps_position_listener.cpp.o[0m
+[2.083s] [ 25%] [32mBuilding CXX object CMakeFiles/sensor_combined_listener.dir/src/examples/listeners/sensor_combined_listener.cpp.o[0m
+[2.086s] [ 33%] [32mBuilding CXX object CMakeFiles/frame_transforms.dir/src/lib/frame_transforms.cpp.o[0m
+[7.103s] [ 41%] [32m[1mLinking CXX executable debug_vect_advertiser[0m
+[7.391s] [ 41%] Built target debug_vect_advertiser
+[7.429s] [ 58%] [32mBuilding CXX object CMakeFiles/offboard_control.dir/src/examples/offboard/offboard_control.cpp.o[0m
+[7.429s] [ 58%] [32mBuilding CXX object CMakeFiles/offboard_control_srv.dir/src/examples/offboard/offboard_control_srv.cpp.o[0m
+[7.446s] [ 58%] Built target ament_cmake_python_copy_px4_ros_com
+[7.789s] running egg_info
+[7.794s] creating px4_ros_com.egg-info
+[7.818s] writing px4_ros_com.egg-info/PKG-INFO
+[7.819s] writing dependency_links to px4_ros_com.egg-info/dependency_links.txt
+[7.820s] writing top-level names to px4_ros_com.egg-info/top_level.txt
+[7.820s] writing manifest file 'px4_ros_com.egg-info/SOURCES.txt'
+[7.904s] reading manifest file 'px4_ros_com.egg-info/SOURCES.txt'
+[7.905s] writing manifest file 'px4_ros_com.egg-info/SOURCES.txt'
+[7.968s] [ 58%] Built target ament_cmake_python_build_px4_ros_com_egg
+[10.566s] [ 66%] [32m[1mLinking CXX shared library libframe_transforms.so[0m
+[11.136s] [ 66%] Built target frame_transforms
+[12.007s] [ 75%] [32m[1mLinking CXX executable sensor_combined_listener[0m
+[12.059s] [ 83%] [32m[1mLinking CXX executable vehicle_gps_position_listener[0m
+[12.626s] [ 83%] Built target sensor_combined_listener
+[12.690s] [ 83%] Built target vehicle_gps_position_listener
+[13.826s] [ 91%] [32m[1mLinking CXX executable offboard_control[0m
+[14.061s] [ 91%] Built target offboard_control
+[14.851s] [100%] [32m[1mLinking CXX executable offboard_control_srv[0m
+[15.166s] [100%] Built target offboard_control_srv
+[15.183s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com -- -j12 -l12
+[15.184s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com
+[15.191s] -- Install configuration: ""
+[15.191s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/sensor_combined_listener
+[15.196s] -- Set runtime path of "/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/sensor_combined_listener" to ""
+[15.196s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/vehicle_gps_position_listener
+[15.200s] -- Set runtime path of "/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/vehicle_gps_position_listener" to ""
+[15.200s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/debug_vect_advertiser
+[15.201s] -- Set runtime path of "/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/debug_vect_advertiser" to ""
+[15.202s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control
+[15.203s] -- Set runtime path of "/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control" to ""
+[15.204s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control_srv
+[15.206s] -- Set runtime path of "/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control_srv" to ""
+[15.206s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/library_path.sh
+[15.206s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/library_path.dsv
+[15.206s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/include/px4_ros_com
+[15.206s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/include/px4_ros_com/frame_transforms.h
+[15.206s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/libframe_transforms.so
+[15.212s] -- Set runtime path of "/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/libframe_transforms.so" to ""
+[15.212s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com//launch
+[15.213s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com//launch/sensor_combined_listener.launch.py
+[15.214s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com//launch/offboard_control_launch.yaml
+[15.214s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com//test
+[15.214s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/pipeline_io_test.py
+[15.214s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/test_output.py
+[15.214s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/__init__.py
+[15.215s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/test_input.py
+[15.215s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/pythonpath.sh
+[15.215s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/pythonpath.dsv
+[15.215s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info
+[15.215s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/dependency_links.txt
+[15.217s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/SOURCES.txt
+[15.218s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/top_level.txt
+[15.218s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/PKG-INFO
+[15.218s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com
+[15.218s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/__init__.py
+[15.218s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/module_to_import.py
+[15.253s] Listing '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com'...
+[15.253s] Compiling '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/__init__.py'...
+[15.253s] Compiling '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/module_to_import.py'...
+[15.265s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control.py
+[15.266s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/ament_index/resource_index/package_run_dependencies/px4_ros_com
+[15.266s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/ament_index/resource_index/parent_prefix_path/px4_ros_com
+[15.266s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/ament_prefix_path.sh
+[15.266s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/ament_prefix_path.dsv
+[15.266s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/path.sh
+[15.266s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/path.dsv
+[15.267s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.bash
+[15.267s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.sh
+[15.267s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.zsh
+[15.267s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.dsv
+[15.267s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.dsv
+[15.267s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/ament_index/resource_index/packages/px4_ros_com
+[15.268s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/export_frame_transformsExport.cmake
+[15.268s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/export_frame_transformsExport-noconfig.cmake
+[15.268s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.268s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_targets-extras.cmake
+[15.268s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_include_directories-extras.cmake
+[15.268s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_libraries-extras.cmake
+[15.268s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/px4_ros_comConfig.cmake
+[15.269s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/px4_ros_comConfig-version.cmake
+[15.269s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.xml
+[15.272s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com

@@ -1,0 +1,224 @@
+[0.111s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.111s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x77b237c6b370>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x77b237c6a710>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x77b237c6a710>>, mixin_verb=('build',))
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.149s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/aryan/hydrone_workspace/ros2_ws'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ros'
+[0.168s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_msgs' with type 'ros.ament_cmake' and name 'px4_msgs'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extensions ['ignore', 'ignore_ament_install']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'ignore'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'ignore_ament_install'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extensions ['colcon_pkg']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'colcon_pkg'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extensions ['colcon_meta']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'colcon_meta'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extensions ['ros']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'ros'
+[0.170s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_ros_com' with type 'ros.ament_cmake' and name 'px4_ros_com'
+[0.170s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.170s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.170s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.170s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.170s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.190s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.191s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.193s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 301 installed packages in /opt/ros/humble
+[0.194s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.231s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_args' from command line to 'None'
+[0.231s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_target' from command line to 'None'
+[0.231s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.231s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.231s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.231s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.231s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.231s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.231s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.231s] DEBUG:colcon.colcon_core.verb:Building package 'px4_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs', 'merge_install': False, 'path': '/home/aryan/hydrone_workspace/ros2_ws/src/px4_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'px4_ros_com' build argument 'cmake_args' from command line to 'None'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'px4_ros_com' build argument 'cmake_target' from command line to 'None'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'px4_ros_com' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'px4_ros_com' build argument 'cmake_clean_cache' from command line to 'False'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'px4_ros_com' build argument 'cmake_clean_first' from command line to 'False'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'px4_ros_com' build argument 'cmake_force_configure' from command line to 'False'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'px4_ros_com' build argument 'ament_cmake_args' from command line to 'None'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'px4_ros_com' build argument 'catkin_cmake_args' from command line to 'None'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'px4_ros_com' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.232s] DEBUG:colcon.colcon_core.verb:Building package 'px4_ros_com' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com', 'merge_install': False, 'path': '/home/aryan/hydrone_workspace/ros2_ws/src/px4_ros_com', 'symlink_install': False, 'test_result_base': None}
+[0.232s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.233s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.234s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/aryan/hydrone_workspace/ros2_ws/src/px4_msgs' with build type 'ament_cmake'
+[0.234s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/aryan/hydrone_workspace/ros2_ws/src/px4_msgs'
+[0.249s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.249s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.249s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.257s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/aryan/hydrone_workspace/ros2_ws/src/px4_msgs -DCMAKE_INSTALL_PREFIX=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs
+[4.026s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/aryan/hydrone_workspace/ros2_ws/src/px4_msgs -DCMAKE_INSTALL_PREFIX=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs
+[4.028s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs -- -j12 -l12
+[290.225s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs -- -j12 -l12
+[290.238s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs
+[292.127s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_msgs)
+[292.131s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/px4_msgs
+[292.148s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs' for CMake module files
+[292.149s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs' for CMake config files
+[292.150s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'cmake_prefix_path')
+[292.151s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.ps1'
+[292.154s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.dsv'
+[292.156s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.sh'
+[292.159s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib'
+[292.159s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'ld_library_path_lib')
+[292.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.ps1'
+[292.160s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.dsv'
+[292.161s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.sh'
+[292.161s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/bin'
+[292.162s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib/pkgconfig/px4_msgs.pc'
+[292.163s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib/python3.10/site-packages'
+[292.163s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/bin'
+[292.164s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.ps1'
+[292.167s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.dsv'
+[292.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.sh'
+[292.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.bash'
+[292.170s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.zsh'
+[292.171s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/colcon-core/packages/px4_msgs)
+[292.172s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_msgs)
+[292.173s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs' for CMake module files
+[292.174s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs' for CMake config files
+[292.175s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'cmake_prefix_path')
+[292.175s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.ps1'
+[292.175s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.dsv'
+[292.176s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.sh'
+[292.177s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib'
+[292.177s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'ld_library_path_lib')
+[292.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.ps1'
+[292.177s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.dsv'
+[292.178s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.sh'
+[292.178s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/bin'
+[292.178s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib/pkgconfig/px4_msgs.pc'
+[292.179s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib/python3.10/site-packages'
+[292.179s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/bin'
+[292.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.ps1'
+[292.180s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.dsv'
+[292.181s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.sh'
+[292.181s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.bash'
+[292.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/px4_msgs/package.zsh'
+[292.182s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/share/colcon-core/packages/px4_msgs)
+[292.183s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/aryan/hydrone_workspace/ros2_ws/src/px4_ros_com' with build type 'ament_cmake'
+[292.183s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/aryan/hydrone_workspace/ros2_ws/src/px4_ros_com'
+[292.184s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[292.184s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[292.202s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/aryan/hydrone_workspace/ros2_ws/src/px4_ros_com -DCMAKE_INSTALL_PREFIX=/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com
+[294.186s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/aryan/hydrone_workspace/ros2_ws/src/px4_ros_com -DCMAKE_INSTALL_PREFIX=/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com
+[294.188s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com -- -j12 -l12
+[307.368s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com -- -j12 -l12
+[307.369s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com
+[307.456s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_ros_com)
+[307.457s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com' for CMake module files
+[307.458s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aryan/hydrone_workspace/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/px4_ros_com
+[307.458s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com' for CMake config files
+[307.459s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_ros_com', 'cmake_prefix_path')
+[307.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/cmake_prefix_path.ps1'
+[307.460s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/cmake_prefix_path.dsv'
+[307.461s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/cmake_prefix_path.sh'
+[307.461s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib'
+[307.462s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_ros_com', 'ld_library_path_lib')
+[307.462s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/ld_library_path_lib.ps1'
+[307.462s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/ld_library_path_lib.dsv'
+[307.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/ld_library_path_lib.sh'
+[307.463s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/bin'
+[307.463s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/pkgconfig/px4_ros_com.pc'
+[307.463s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/python3.10/site-packages'
+[307.464s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/bin'
+[307.464s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.ps1'
+[307.465s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.dsv'
+[307.465s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.sh'
+[307.466s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.bash'
+[307.466s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.zsh'
+[307.468s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/colcon-core/packages/px4_ros_com)
+[307.469s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_ros_com)
+[307.470s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com' for CMake module files
+[307.470s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com' for CMake config files
+[307.471s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_ros_com', 'cmake_prefix_path')
+[307.471s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/cmake_prefix_path.ps1'
+[307.472s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/cmake_prefix_path.dsv'
+[307.472s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/cmake_prefix_path.sh'
+[307.473s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib'
+[307.473s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_ros_com', 'ld_library_path_lib')
+[307.473s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/ld_library_path_lib.ps1'
+[307.474s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/ld_library_path_lib.dsv'
+[307.474s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/hook/ld_library_path_lib.sh'
+[307.474s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/bin'
+[307.474s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/pkgconfig/px4_ros_com.pc'
+[307.475s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/lib/python3.10/site-packages'
+[307.475s] Level 1:colcon.colcon_core.environment:checking '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/bin'
+[307.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.ps1'
+[307.476s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.dsv'
+[307.476s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.sh'
+[307.477s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.bash'
+[307.477s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.zsh'
+[307.478s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan/hydrone_workspace/ros2_ws/install/px4_ros_com/share/colcon-core/packages/px4_ros_com)
+[307.478s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[307.478s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[307.478s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[307.478s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[307.489s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[307.489s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[307.489s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[307.505s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[307.506s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aryan/hydrone_workspace/ros2_ws/install/local_setup.ps1'
+[307.508s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/aryan/hydrone_workspace/ros2_ws/install/_local_setup_util_ps1.py'
+[307.510s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aryan/hydrone_workspace/ros2_ws/install/setup.ps1'
+[307.512s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aryan/hydrone_workspace/ros2_ws/install/local_setup.sh'
+[307.512s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/aryan/hydrone_workspace/ros2_ws/install/_local_setup_util_sh.py'
+[307.513s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aryan/hydrone_workspace/ros2_ws/install/setup.sh'
+[307.514s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aryan/hydrone_workspace/ros2_ws/install/local_setup.bash'
+[307.515s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aryan/hydrone_workspace/ros2_ws/install/setup.bash'
+[307.516s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aryan/hydrone_workspace/ros2_ws/install/local_setup.zsh'
+[307.517s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aryan/hydrone_workspace/ros2_ws/install/setup.zsh'

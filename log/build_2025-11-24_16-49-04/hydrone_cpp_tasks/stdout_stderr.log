@@ -1,0 +1,13 @@
+[35m[1mConsolidate compiler generated dependencies of target inspection_task[0m
+[35m[1mConsolidate compiler generated dependencies of target base_detector[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/inspection_task.dir/src/detect_number.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/inspection_task.dir/src/inspection_task.cpp.o[0m
+[ 80%] Built target base_detector
+[01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/detect_number.cpp:[m[K In member function ‘[01m[Kvoid Detect::processImage(bool)[m[K’:
+[01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/detect_number.cpp:25:47:[m[K [01;31m[Kerror: [m[K‘[01m[KCV_SHAPE_CROSS[m[K’ was not declared in this scope
+   25 |         Mat structure = getStructuringElement([01;31m[KCV_SHAPE_CROSS[m[K, Size(9, 6));
+      |                                               [01;31m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/inspection_task.dir/build.make:90: CMakeFiles/inspection_task.dir/src/detect_number.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/inspection_task.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

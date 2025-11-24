@@ -1,0 +1,5 @@
+[35m[1mConsolidate compiler generated dependencies of target inspection_task[0m
+[35m[1mConsolidate compiler generated dependencies of target base_detector[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/inspection_task.dir/src/detect_number.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/inspection_task.dir/src/inspection_task.cpp.o[0m
+[ 80%] Built target base_detector

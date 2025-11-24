@@ -1,0 +1,31 @@
+[0.009s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks -- -j12 -l12
+[0.057s] [35m[1mConsolidate compiler generated dependencies of target inspection_task[0m
+[0.070s] [ 40%] Built target base_detector
+[0.079s] [ 60%] [32mBuilding CXX object CMakeFiles/inspection_task.dir/src/detect_number.cpp.o[0m
+[0.943s] [ 80%] [32m[1mLinking CXX executable inspection_task[0m
+[1.627s] [100%] Built target inspection_task
+[1.639s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks -- -j12 -l12
+[1.654s] Invoking command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks
+[1.662s] -- Install configuration: ""
+[1.663s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/lib/hydrone_cpp_tasks/base_detector
+[1.666s] -- Set runtime path of "/home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/lib/hydrone_cpp_tasks/base_detector" to ""
+[1.666s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/lib/hydrone_cpp_tasks/inspection_task
+[1.670s] -- Set runtime path of "/home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/lib/hydrone_cpp_tasks/inspection_task" to ""
+[1.670s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/include/hydrone_cpp_tasks
+[1.671s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/include/hydrone_cpp_tasks/detect_number.hpp
+[1.671s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/ament_index/resource_index/package_run_dependencies/hydrone_cpp_tasks
+[1.671s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/ament_index/resource_index/parent_prefix_path/hydrone_cpp_tasks
+[1.671s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/ament_prefix_path.sh
+[1.671s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/ament_prefix_path.dsv
+[1.672s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/path.sh
+[1.672s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/environment/path.dsv
+[1.672s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.bash
+[1.672s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.sh
+[1.672s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.zsh
+[1.672s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/local_setup.dsv
+[1.672s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/package.dsv
+[1.673s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/ament_index/resource_index/packages/hydrone_cpp_tasks
+[1.673s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/cmake/hydrone_cpp_tasksConfig.cmake
+[1.673s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/cmake/hydrone_cpp_tasksConfig-version.cmake
+[1.673s] -- Installing: /home/aryan/hydrone_workspace/ros2_ws/install/hydrone_cpp_tasks/share/hydrone_cpp_tasks/package.xml
+[1.675s] Invoked command in '/home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aryan/hydrone_workspace/ros2_ws/build/hydrone_cpp_tasks

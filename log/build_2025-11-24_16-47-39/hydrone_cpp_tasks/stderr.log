@@ -1,0 +1,14 @@
+[01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/detect_number.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Khydrone_cpp_tasks/detect_number.hpp: No such file or directory
+    1 | #include [01;31m[K"hydrone_cpp_tasks/detect_number.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/inspection_task.dir/build.make:90: CMakeFiles/inspection_task.dir/src/detect_number.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+[01m[K/home/aryan/hydrone_workspace/ros2_ws/src/hydrone_cpp_tasks/src/inspection_task.cpp:7:10:[m[K [01;31m[Kfatal error: [m[Khydrone_cpp_tasks/detect_number.hpp: No such file or directory
+    7 | #include [01;31m[K"hydrone_cpp_tasks/detect_number.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/inspection_task.dir/build.make:76: CMakeFiles/inspection_task.dir/src/inspection_task.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/inspection_task.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

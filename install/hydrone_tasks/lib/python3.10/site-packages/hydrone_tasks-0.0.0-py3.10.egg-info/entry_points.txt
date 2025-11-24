@@ -1,0 +1,2 @@
+[console_scripts]
+sensors_detector = hydrone_tasks.sensors_detector:main
